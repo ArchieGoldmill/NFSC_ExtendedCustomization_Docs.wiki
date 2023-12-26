@@ -16,5 +16,14 @@ MARKER	ALL	_HOOD_AMIM00	ANIM_END	KIT00_HOOD	0 -60 0
 ```
 
 How it works:
-_ANIM_START_ defiens axis of rotation and initial position, _ANIM_END_ defines the final position and roation angles 
+_ANIM_START_ defiens axis of rotation and initial position, _ANIM_END_ defines the final position and roation angles.
+
+Currently only the following parts support animations:
+* HOOD
+* LEFT_HEADLIGHT
+* RIGHT_HEADLIGHT
+* DOOR_LEFT
+* DOOR_RIGHT
+* BRAKELIGHT
+* SPOILER
 
