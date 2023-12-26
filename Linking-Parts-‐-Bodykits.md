@@ -29,3 +29,5 @@ Bodykit can have the following parts included:
 * ROOF
 
 _Notice that some parts only include left option, this is due to the fact that they also use other way of linking, see [Linking Parts - Special cases](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Linking-Parts-%E2%80%90-Special-cases)_
+
+To link part to a bodykit, it should have at least one **KITW_** Integer attribute. The value should be equal to the bodykit's [KITNUMBER](#KITNUMBER)
