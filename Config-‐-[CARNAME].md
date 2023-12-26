@@ -34,3 +34,5 @@ Config supports the following parts:
 | PART_MISC | ❌ | ✅ |
 | PART_CUSTOM_HUD | ✅ | ❌ |
 | PART_STEERINGWHEEL | ✅ | ❌ |
+| PART_BRAKELIGHT | ✅ | ❌ |
+| PART_HEADLIGHT | ✅ | ❌ |
