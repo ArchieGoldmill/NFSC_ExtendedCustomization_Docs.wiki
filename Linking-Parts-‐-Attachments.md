@@ -25,3 +25,5 @@ MARKER		ALL	_SEAT_RIGHT		SEAT_RIGHT		KIT00_INTERIOR	0 0 0
 Addtionally you can add **MARKER_X_S**(where **X** is the number) or **MARKER_X_SX**, **MARKER_X_SY**, **MARKER_X_SZ** Floating attributes to specify scaling for the attachment.
 
 In case you do not need to move or rotate attachment, you can ignore step #3.
+
+If attachemnt has **MARKER_** then it will only appear in the list of parts if any of the target parts has the same attribute.
