@@ -1,0 +1,1 @@
+Main configuration file that contains shared settings. Generally you don't need to make any changes to this file, unless you want to disable certain features or debug them.
