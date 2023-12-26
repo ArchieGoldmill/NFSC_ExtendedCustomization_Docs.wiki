@@ -31,6 +31,9 @@ Bodykit can have the following parts included:
 _Notice that some parts only include left option, this is due to the fact that they also use other way of linking, see [Linking Parts - Special cases](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Linking-Parts-%E2%80%90-Special-cases)_
 
 To link part to a bodykit, it should have at least one **KITW_** Integer attribute. The value should be equal to the bodykit's [KITNUMBER](#KITNUMBER).
+
 Parts can have unlimited ammount of **KITW_** attributes, but it should start from 0, **KITW_0**, **KITW_1** and so on.
+
 If part has **KITW_** then it gets only visible when specific bodykit is installed on the car, parts with other **KITW_** values or without it are filtered out.
+
 When new bodykit is installed, script verifies that only supported parts are installed on the car, if any of the current parts is not compatible with new kit, the first compatible part will be installed instead.
