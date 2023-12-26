@@ -1,6 +1,6 @@
 To add visual representaion of neon, you can add neon markers, that are used to render neon tubes in game.
 
-Marker names are **NEON_STARTXX** and **NEON_ENDXX**, where **XX **is the number of neon tube, for exaple 00, 01, 02 etc. You can add up to 99 neon tubes to a single part.
+Marker names are **NEON_STARTXX** and **NEON_ENDXX**, where **XX** is the number of neon tube, for exaple 00, 01, 02 etc. You can add up to 99 neon tubes to a single part.
 
 Neon markers can be added to the following parts:
 * FRONT_BUMPER
