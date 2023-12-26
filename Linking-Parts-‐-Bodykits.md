@@ -1,0 +1,1 @@
+One of the ways to link parts together are bodykits. Ulike vanilla, Extended Customization provides Pro Street like approach to bodykits, where kit consist of various parts, such as bumpers, skirts, fenders etc.
