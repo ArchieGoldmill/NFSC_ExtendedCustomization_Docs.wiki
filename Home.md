@@ -1,1 +1,3 @@
-Welcome to the NFSC_ExtendedCustomization_Docs wiki!
+Welcome to the NFSC ExtendedCustomization wiki!
+
+This guide is going to help you make ExtendedCustomization compatible mod.
