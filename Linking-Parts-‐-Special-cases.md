@@ -1,7 +1,7 @@
 Some parts in game consit of multiple, and so to make customization easier they are combined into groups.
 Since usually when you install left mirror, you'd also want right mirror to be changed with it.
 
-To  make this happen Extended Customization treats **LEFT** or **FRONT** part as a main one. This measn that changing left part whould cause other connected parts to change.
+To  make this happen Extended Customization treats **LEFT** or **FRONT** part as a main one. This means that changing left part whould cause other connected parts to change.
 
 To link parts together we need to add **KITNUMBER** Integer attribute to each of the parts with the same value.
 
