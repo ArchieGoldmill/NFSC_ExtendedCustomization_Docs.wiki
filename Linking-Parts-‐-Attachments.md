@@ -22,5 +22,6 @@ MARKER		ALL	_STEERINGWHEEL		STEERINGWHEEL		KIT00_INTERIOR	0 20 0
 MARKER		ALL	_SEAT_LEFT		SEAT_LEFT		KIT00_INTERIOR	0 0 0
 MARKER		ALL	_SEAT_RIGHT		SEAT_RIGHT		KIT00_INTERIOR	0 0 0
 ```
+Addtionally you can add **MARKER_X_S**(where x is the number) or **MARKER_X_SX**, **MARKER_X_SY**, **MARKER_X_SZ** Floating attributes to specify scaling for the attachment.
 
 In case you do not need to move or rotate attachment, you can ignore step #3.
