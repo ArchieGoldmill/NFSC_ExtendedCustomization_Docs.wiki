@@ -11,7 +11,7 @@ Attachments can be connected to the following parts:
 * ROOF,
 * BRAKELIGHT (TRUNK)
 * HOOD
-3. Add a marker to the target part mesh, you need to specify it in the car's compile txt file. Marker name is completely up to you.
+3. (Optional)Add a marker to the target part mesh, you need to specify it in the car's compile txt file. Marker name is completely up to you.
 You'll have to add them to the list of all markers in NFS-CarToolkit\Data\Carbon\PositionMarkers.txt, do not forget to Reload DATA foler in CTK.
 
 ![image](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/assets/52400890/2df6c517-87a1-4525-b024-f4468e22af45)
@@ -22,3 +22,5 @@ MARKER		ALL	_STEERINGWHEEL		STEERINGWHEEL		KIT00_INTERIOR	0 20 0
 MARKER		ALL	_SEAT_LEFT		SEAT_LEFT		KIT00_INTERIOR	0 0 0
 MARKER		ALL	_SEAT_RIGHT		SEAT_RIGHT		KIT00_INTERIOR	0 0 0
 ```
+
+In case you do not need to move or rotate attachment, you can ignore step #3.
