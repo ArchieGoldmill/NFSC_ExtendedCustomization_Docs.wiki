@@ -17,13 +17,13 @@ Extended customization provides the following features:
 | FixAutosculptExhaustFX | Fixes autosculpt exhausts to have fire FX |
 | FixAutosculptLods | Fixes lods to have proper autosculpt poses applied to them |
 | FixClaiperLighting | Fixes lighting on calipers so they do not use it from brake discs |
-| FixDecals = 1 | Decal texture is now defiend by TEXTURE_NAME rather then part name |
+| FixDecals | Decal texture is now defiend by TEXTURE_NAME rather then part name |
 | FixShadowClipping | Fixes shadow clipping through the sidewalks and unveven roads |
 | FixTireSkids | Fixes tire skids offset |
 | FixVinylTransformOrder | Fixes vinyls transformations so rotation and skew are applied properly |
-| FixWheelLighting = 1 | Fixes lighting on wide wheels, so they are not shiny anymore |
+| FixWheelLighting | Fixes lighting on wide wheels, so they are not shiny anymore |
 | IgnoreSpoilerBoundingBox | Shadow will now not be affected by spoilers |
-| LicensePlateText = 1 | Adds autosculpt text input for license paltes |
+| LicensePlateText | Adds autosculpt text input for license paltes |
 | Neon | Adds various neons |
 | PartAnimations | Adds part animations |
 | ProperDecalMirror | Decal vinyls are now porperly mirrored to the other side of the car, so they are readable |
