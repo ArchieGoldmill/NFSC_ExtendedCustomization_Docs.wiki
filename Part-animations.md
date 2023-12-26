@@ -5,7 +5,16 @@ The markers are:
 * ANIM_START
 * ANIM_END
 
-you'll have to add them to the list of all markers in _NFS-CarToolkit\Data\Carbon\PositionMarkers.txt_, do not forget to Reload DATA foler in CTK.
+You'll have to add them to the list of all markers in _NFS-CarToolkit\Data\Carbon\PositionMarkers.txt_, do not forget to Reload DATA foler in CTK.
 
 ![image](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/assets/52400890/2df6c517-87a1-4525-b024-f4468e22af45)
+
+Here is example for marker setup for open hood animation, notice that only one actual marker __HOOD_AMIM00_ is used, since hood only need to roate, not to move, but you can use different ones for _ANIM_START_ and _ANIM_END_
+```
+MARKER	ALL	_HOOD_AMIM00	ANIM_START	KIT00_HOOD	0 0 0
+MARKER	ALL	_HOOD_AMIM00	ANIM_END	KIT00_HOOD	0 -60 0
+```
+
+How it works:
+_ANIM_START_ defiens axis of rotation and initial position, _ANIM_END_ defines the final position and roation angles 
 
