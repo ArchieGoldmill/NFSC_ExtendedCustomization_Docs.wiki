@@ -40,3 +40,6 @@ Since some parts are out of car's scope, TRUNK part support the following attrib
 | ANIMATE_LICENSE_PLATE | Boolean | Disables or enables LICENSE_PLATE animation with TRUNK part. |
 
 other sub parts support ANIMATE Boolean attribute, that can define per part if it should be animated.
+
+## Active aero
+Besides animation markers, SPOILER part should also have ACTIVE_AERO Floating attribute, that defines the speed, at which activate aero should be activated.
