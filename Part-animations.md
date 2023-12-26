@@ -14,7 +14,7 @@ Here is example for marker setup for open hood animation, notice that only one a
 MARKER	ALL	_HOOD_AMIM00	ANIM_START	KIT00_HOOD	0 0 0
 MARKER	ALL	_HOOD_AMIM00	ANIM_END	KIT00_HOOD	0 -60 0
 ```
-![image](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/assets/52400890/4a387df3-8cef-4647-a5f8-c44dfcbb3f27)
+![image](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/assets/52400890/4a387df3-8cef-4647-a5f8-c44dfcbb3f27 | width=300)
 
 
 How it works:
