@@ -45,4 +45,4 @@ Since some parts are out of car's scope, TRUNK part supports the following attri
 other sub parts support **ANIMATE** Boolean attribute, that can define per part if it should be animated.
 
 ## Active aero
-Besides animation markers, SPOILER part should also have **ACTIVE_AERO** Floating attribute, that defines the speed in KM/H, at which activate aero should be activated.
+Besides animation markers, SPOILER part should also have **ACTIVE_AERO** Integer attribute, that defines the speed in KM/H, at which activate aero should be activated.
