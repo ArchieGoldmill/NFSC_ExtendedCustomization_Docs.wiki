@@ -17,14 +17,17 @@ MARKER	ALL	_HOOD_AMIM00	ANIM_END	KIT00_HOOD	0 -60 0
 <img src="https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/assets/52400890/4a387df3-8cef-4647-a5f8-c44dfcbb3f27" width=300><br />
 <br />
 How it works:
-_ANIM_START_ defiens axis of rotation and initial position, _ANIM_END_ defines the final position and roation angles.
-
+_ANIM_START_ defiens axis of rotation and initial position, _ANIM_END_ defines the final position and roation angles.<br />
+<br />
+Animated parts also include sub parts that are going to be aniamted with them.
 Currently only the following parts support animations:
-* HOOD
-* LEFT_HEADLIGHT
-* RIGHT_HEADLIGHT
-* DOOR_LEFT
-* DOOR_RIGHT
-* BRAKELIGHT
-* SPOILER
+| Part  | Sub parts |
+| ------------- | ------------- |
+| HOOD | |
+| LEFT_HEADLIGHT | LEFT_HEADLIGHT_GLASS |
+| RIGHT_HEADLIGHT | RIGHT_HEADLIGHT_GLASS |
+| DOOR_LEFT | FRONT_LEFT_WINDOW, LEFT_SIDE_MIRROR |
+| DOOR_RIGHT | FRONT_RIGHT_WINDOW, RIGHT_SIDE_MIRROR |
+| BRAKELIGHT (trunk) | REAR_WINDOW, DECAL_REAR_WINDOW, SPOILER, UNIVERSAL_SPOILER_BASE, LICENSE_PLATE |
+| SPOILER |  |
 
