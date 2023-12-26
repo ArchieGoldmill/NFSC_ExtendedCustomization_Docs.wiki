@@ -7,3 +7,5 @@ For inner wheel part:
 
 For rim part:
 * MAGLIP
+
+![image](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/assets/52400890/85cf7bb5-7477-416c-9068-16c6c2fb9fe7)
