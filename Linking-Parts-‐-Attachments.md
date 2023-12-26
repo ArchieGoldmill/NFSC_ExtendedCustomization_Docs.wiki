@@ -29,3 +29,5 @@ In case you do not need to move or rotate attachment, you can ignore step #3.
 If attachemnt has **MARKER_** then it will only appear in the list of parts if any of the target parts has the same attribute.
 
 ![image](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/assets/52400890/c07e98f7-c219-489c-9c65-8a0723f0de9b)
+![image](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/assets/52400890/8ed0aad2-1892-4d6b-8078-2b8d254157c1)
+
