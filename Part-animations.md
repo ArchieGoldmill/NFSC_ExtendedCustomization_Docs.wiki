@@ -31,3 +31,12 @@ Currently only the following parts support animations:
 | BRAKELIGHT (trunk) | REAR_WINDOW, DECAL_REAR_WINDOW, SPOILER, UNIVERSAL_SPOILER_BASE, LICENSE_PLATE |
 | SPOILER |  |
 
+_Notice that SPOILER can be sub part of TRUNK, in this case spoiler can not have its own animation._
+
+Since some parts are out of car's scope, TRUNK part support the following attributes
+| Name | Type | Description |
+| ------------- | ------------- | ------------- |
+| ANIMATE_SPOILER | Boolean | Disables or enables SPOILER animation with TRUNK part. |
+| ANIMATE_LICENSE_PLATE | Boolean | Disables or enables LICENSE_PLATE animation with TRUNK part. |
+
+other sub parts support ANIMATE Boolean attribute, that can define per part if it should be animated.
