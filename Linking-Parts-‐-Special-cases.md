@@ -1,4 +1,4 @@
-Some parts in game consits of multiple, and so to make customization easier they are combined into groups.
+Some parts in game consit of multiple, and so to make customization easier they are combined into groups.
 
 Since usually when you install left mirror, you'd also want right mirror to be changed with it.
 
