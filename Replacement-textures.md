@@ -6,4 +6,4 @@ Replacement textures use special placeholder names that then can be dynamically 
 **INTERIOR** is used with **TEXTURE_NAME** Key attribute, this way interior texture can be replaced on car parts that use it but are not part of interior mesh, for example: doors interior part or roof. First script will look directly for **TEXTURE_NAME**, in case not found it will attempt to use **TEXTURE_NAME**_OFF.
 
 ## INTERIOR_GLOW
-**INTERIOR_GLOW** is used to swap interior on and off textures when in frontend or in race. This texture also uses **TEXTURE_NAME** Key attribute to define base texture name, and then adds _OFF and _ON postfixes.
+**INTERIOR_GLOW** is used to swap interior on and off textures when in frontend or in race. This texture also uses **TEXTURE_NAME** Key attribute to define base texture name, and then adds _OFF and _ON postfixes. This textures can benefit from [Emissive On](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Emissive-textures) class name.
