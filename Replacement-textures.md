@@ -1,0 +1,1 @@
+Replacement textures use special placeholder names that then can be dynamically replaced in game. 
