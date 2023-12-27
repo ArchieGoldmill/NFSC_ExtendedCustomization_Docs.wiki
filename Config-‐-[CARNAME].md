@@ -7,8 +7,8 @@ Config supports the following parts:
 | Section  | Aftermarket | Autosculpt |
 | ------------- | ------------- | ------------- |
 | PART_BODY  | ✅ | ❌ |
-| PART_FRONT_BUMPER| ✅ | ✅ |
-| PART_REAR_BUMPER| ✅ | ✅ |
+| PART_FRONT_BUMPER | ✅ | ✅ |
+| PART_REAR_BUMPER | ✅ | ✅ |
 | PART_SKIRT | ✅ | ✅ |
 | PART_HOOD | ✅ | ✅ |
 | PART_ROOF_SCOOP | ✅ | ✅ |
@@ -36,3 +36,13 @@ Config supports the following parts:
 | PART_STEERINGWHEEL | ✅ | ❌ |
 | PART_BRAKELIGHT | ✅ | ❌ |
 | PART_HEADLIGHT | ✅ | ❌ |
+
+Each part configuration should start with Section name, for example [PART_FRONT_BUMPER].
+Then under it you can define part settings, such as:
+| Name | Values |
+| ------------- | ------------- |
+| AftermarketEnabled  | **-1** - use value from [main config file](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Config-%E2%80%90-ExtendedCustomization.ini) (this is default value, so no need to specify explicitly), 0 - remove part from aftermarket parts, 1 - add part to aftermarket parts |
+| AutosculptEnabled | **-1** - use value from [main config file](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Config-%E2%80%90-ExtendedCustomization.ini) (this is default value, so no need to specify explicitly), 0 - remove part from autosculpt parts, 1 - add part to autosculpt parts |
+| Camera | String value of camera to be used for specific part, leave empty or do not specify at all to use value from [main config file](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Config-%E2%80%90-ExtendedCustomization.ini) |
+| Header | String name of a localized string to be used as a name for a part, leave empty or do not specify at all to use value from [main config file](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Config-%E2%80%90-ExtendedCustomization.ini) |
+| Animate | Defines part to be animated when part is selected in the customization menu, 0 - none, 1 - headlights, 2 - hood, 3 - left door, 4 - right door, 5 - doors, 6 - trunk. **-1** - use value from [main config file](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Config-%E2%80%90-ExtendedCustomization.ini) (this is default value, so no need to specify explicitly)
