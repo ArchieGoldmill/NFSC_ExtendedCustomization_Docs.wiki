@@ -7,3 +7,6 @@ Replacement textures use special placeholder names that then can be dynamically 
 
 ## INTERIOR_GLOW
 **INTERIOR_GLOW** is used to swap interior on and off textures when in frontend or in race. This texture also uses **TEXTURE_NAME** Key attribute to define base texture name, and then adds _OFF and _ON postfixes. This textures can benefit from [Emissive On](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Emissive-textures) class name.
+
+## REVERSE
+**REVERSE** is used to swap textures when car is going backwards, so now not only the flare but also the texture is indicating. The textures to swap are [CARNAME]_REVERSE_OFF and [CARNAME]_REVERSE_ON.
