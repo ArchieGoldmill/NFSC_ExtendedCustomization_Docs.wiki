@@ -1,0 +1,1 @@
+To define flare color you need to add **RED**, **GREEN** and **BLUE** Integer attributes to the **LEFT_HEADLIGHT** part.
