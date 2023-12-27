@@ -10,3 +10,6 @@ Replacement textures use special placeholder names that then can be dynamically 
 
 ## REVERSE
 **REVERSE** is used to swap textures when car is going backwards, so now not only the flare but also the texture is indicating. The textures to swap are [CARNAME]_REVERSE_OFF and [CARNAME]_REVERSE_ON.
+
+## DAMAGE
+Headlights and brakelights now support Pro Street like damage textures to them. You need to use default texture names, such as HEADLIGHT_LEFT, HEADLIGHT_GLASS_LEFT etc to make it work. Script check if damage texture exists and applies it when car get certain ammount of damage. Texture name should countain **_DAMAGE0** in the end, for example [CARNAME]_KIT00_HEADLIGHT_DAMAGE0.
