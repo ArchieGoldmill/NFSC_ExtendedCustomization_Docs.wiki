@@ -2,6 +2,7 @@ Car specific configuration file, should be stored in _scripts\ExtendedCustomizat
 
 File name should match the car's name in CARS folder.
 
+### [PART_<PART_NAME>]
 Config supports the following parts:
 
 | Section  | Aftermarket | Autosculpt |
@@ -47,3 +48,8 @@ Then under it you can define part settings, such as:
 | Camera | String value of camera to be used for specific part, leave empty or do not specify at all to use value from [main config file](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Config-%E2%80%90-ExtendedCustomization.ini) |
 | Header | String name of a localized string to be used as a name for a part, leave empty or do not specify at all to use value from [main config file](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Config-%E2%80%90-ExtendedCustomization.ini) |
 | Animate | Defines part to be animated when part is selected in the customization menu, 0 - none, 1 - headlights, 2 - hood, 3 - left door, 4 - right door, 5 - doors, 6 - trunk. **-1** - use value from [main config file](https://github.com/ArchieGoldmill/NFSC_ExtendedCustomization_Docs/wiki/Config-%E2%80%90-ExtendedCustomization.ini) (this is default value, so no need to specify explicitly)
+
+### [CUSTOM_TEXTURES]
+Since cars a loaded dynamically into game memmory, game only loads specific texture names from car's textures.bin. Why not load everything there is you might ask, well in Underground series cars had a lot of alternative textures for different headlights, brakelights and engines. Although Carbon does not have this type of customization anymore the texture load code is still the same.
+
+However is already existing textures are not enough you can use Custom Texture names.
